@@ -102,6 +102,7 @@ def stars(s):
     return STAR.replace("{s}", str(s)) * 5
 
 BADGE = r'''<!-- Avis Google - Landes Immo 40 (badge + fenêtre d'avis) - code autonome, sans service externe -->
+<style>@media(max-width:480px){#li40-avis-badge{left:10px!important;bottom:12px!important}#li40-avis-open{padding:6px 9px!important;gap:2px!important}#li40-avis-open>svg{width:20px!important;height:20px!important}#li40-avis-open span{font-size:16px!important;gap:4px!important}#li40-avis-open span svg{width:14px!important;height:14px!important}}</style>
 <div id="li40-avis-badge" style="position:fixed;left:18px;bottom:18px;z-index:99998;font-family:Lato,Arial,sans-serif;">
   <button type="button" id="li40-avis-open" aria-label="Ouvrir les avis Google, note __NOTE__ sur 5" style="display:flex;flex-direction:column;align-items:center;gap:4px;background:rgba(255,255,255,.92);border:0;border-radius:10px;padding:10px 16px;cursor:pointer;box-shadow:0 3px 12px rgba(0,0,0,.22);">
     __GLOGO24__
