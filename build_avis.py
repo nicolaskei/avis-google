@@ -147,7 +147,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 '''
 
 CAROUSEL = r'''<!-- Avis Google - Landes Immo 40 (carrousel pour la page Estimation) - code autonome -->
-<section id="li40-avis-car" style="max-width:1100px;margin:40px auto;padding:0 16px;font-family:Lato,Arial,sans-serif;">
+<section id="li40-avis-car" style="max-width:1100px;margin:-60px auto 40px;position:relative;z-index:2;padding:0 16px;font-family:Lato,Arial,sans-serif;">
   <div style="text-align:center;margin-bottom:22px;">
     <h2 style="margin:0 0 8px;font-size:26px;color:#222;">Ils nous ont fait confiance</h2>
     <div style="display:inline-flex;align-items:center;gap:8px;color:#222;font-size:16px;">__GLOGO22__ <strong>__NOTE__</strong> <span style="display:inline-flex;gap:1px;">__STARS16__</span> <span style="color:#666;">sur __TOTAL__ avis Google</span></div>
